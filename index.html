@@ -1,0 +1,108 @@
+<!-- File: index.html -->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="index.css" />
+        <!-- TODO 1: Add a favicon and a title -->
+
+        <title>ichanac GitHub Page</title>
+        <link rel="icon" href="assets/spaceship.png">
+
+    </head>
+    <body>
+        <nav>
+            <!-- TODO 2: Add an logo and a name -->
+            <a href="./" id="logo">
+                <img src="assets/spaceship.png" id="icon"/>
+                Ian Chan
+            </a>
+
+            <button id="anchor-list-trigger" onclick="toggleAnchorList()">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentcolor">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M 3 6 h 18 M 3 12 h 18 M 3 18 h 18" />
+                </svg>
+            </button>
+
+            <!-- TODO 3: Add the URL to your GitHub Pages repository -->
+            <ul id="anchor-list">
+                <li id="logo">
+                    <img src="assets/github.png" id="icon">
+                    <a href="https://github.com/IC0510" target="_blank">GitHub</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div id="section-container">
+            <section id="hero">
+                <!-- TODO 4: Assign an h1 heading and a short description about you -->
+                <!-- TODO 4: Replace the 2 <span>...</span> tags with 2 appropriate tags -->
+                <div>
+                    <h1>Hello!</h1>
+                    <div>Avid programmer with a keen interest in game design and artificial intelligence</div>
+                </div>
+                <!-- TODO 4: Add an avatar -->
+                <img id="avatar" src="assets/spaceship.png"/>
+            </section>
+
+            <hr />
+
+            <section id="about">
+                <h2>About</h2>
+                <!-- TODO 5: A short paragraph about you -->
+                <p>Born in Hong Kong to a Japanese mother and a Chinese father, growing up in a multi-cultural family
+                    has helped me develop an open mindset to all things in life. This open mindedness eventually lead
+                    to my discovery of programming, which has been a major hobby and has even lead me to meet some of my
+                    best friends. Now, I'm just following that hobby and seeing where it'll take me as time goes on.
+                </p>
+            </section>
+
+            <hr />
+
+            <section id="skills">
+                <h2>Skills</h2>
+                <!-- TODO 6: Elaborate more skills using HTML elements -->
+                <div id="skill-set">
+                    <a id="skill" class="python" href="https://en.wikipedia.org/wiki/Python" target="_blank">
+                        <img src="assets/python-logo-11609373642q9ewsev5ea.png" id="skillset-icon">
+                        Python
+                    </a>
+                    <a id="skill" class="javascript" href="https://en.wikipedia.org/wiki/JavaScript" target="_blank">
+                        <img src="assets/JavaScript-logo.png" id="skillset-icon">
+                        JavaScript
+                    </a>
+                    <a id="skill" class="html" href="https://en.wikipedia.org/wiki/HTML5" target="_blank">
+                        <img src="assets/HTML5_logo_and_wordmark.svg.png" id="skillset-icon">
+                        HTML
+                    </a>
+                    <a id="skill" class="css" href="https://en.wikipedia.org/wiki/CSS" target="_blank">
+                        <img src="assets/Official_CSS_Logo.svg.png" id="skillset-icon">
+                        CSS
+                    </a>
+                </div>
+            </section>
+
+            <hr />
+
+            <section id="contact">
+                <h2>Contact</h2>
+                <!-- TODO 7: Put your HKUST email without the domain -->
+                <p>ichanac</p>
+            </section>
+        </div>
+
+        <footer>An assessment for COMP 4900 (Fall 2025)</footer>
+
+        <script>
+            function toggleAnchorList() {
+                const anchor_list = document.getElementById("anchor-list");
+                if (window.getComputedStyle(anchor_list).getPropertyValue("--show-anchor-list") == "none") {
+                    anchor_list.style.setProperty("--show-anchor-list", "block");
+                }
+                else {
+                    anchor_list.style.setProperty("--show-anchor-list", "none");
+                }
+            }
+        </script>
+    </body>
+</html>
